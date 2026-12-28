@@ -1,3 +1,8 @@
+# 1.5.50 (28 Dec 2026)
+
+## Dependency Updates
+- [badge4j v1.85.0](https://github.com/silentsoft/badge4j/releases/tag/v1.85.0)
+
 # 1.5.49 (14 Dec 2026)
 
 ## Dependency Updates
